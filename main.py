@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "I can pick you up. Send a pin, not 'by the big tree'; I have met several trees."
+ENTRY_TEXT = 'I put gas in your car. The gauge was on E, so I assume that\'s short for "Eventually Dad notices."'
 MAX_CHARS = 160
 
 
